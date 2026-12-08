@@ -1,27 +1,37 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=270&color=0:FF6B6B,25:FFB86C,50:F7D794,75:6C5CE7,100:00CEC9&text=ARAV%20GUPTA&fontColor=FFFFFF&fontSize=68&fontAlignY=40&desc=just%20a%20human%20collecting%20stories%20%26%20building%20things%20%E2%9C%A8&descSize=19&descAlignY=62&animation=fadeIn" alt="Arav Gupta — collecting stories and building things" />🌻 hey, i'm arav!
-part engineer · part dreamer · full-time curious human
+<div align="center">
 
-<a href="https://readme-typing-svg.demolab.com/demo/"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=20&duration=2800&pause=900&color=FF8A65&center=true&vCenter=true&multiline=false&width=800&height=50&lines=somewhere+between+the+mountains+and+the+terminal+%F0%9F%8F%94%EF%B8%8F;building+things+%E2%80%A2+chasing+sunsets+%E2%80%A2+making+memories;curiosity+is+my+favorite+compass+%F0%9F%A7%AD;life+is+too+big+for+one+identity+%E2%9C%A8" alt="Animated introduction" /></a>
+<img width="100%" src="assets/hero.svg" alt="Arav Gupta: part engineer, part dreamer, full-time curious human" />
 
-<a href="https://unfiltered-tau.vercel.app/#story"><img src="https://img.shields.io/badge/🌎_MY_LITTLE_UNIVERSE-FF6B6B?style=for-the-badge" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/arav-gupta/"><img src="https://img.shields.io/badge/LET'S_CONNECT-6C5CE7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/Aravg2005/"><img src="https://img.shields.io/badge/PUZZLES_&_PROBLEMS-FDAA4B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-<a href="mailto:aravlead@gmail.com"><img src="https://img.shields.io/badge/SAY_HELLO-00BFA6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.instagram.com/mystexecer"><img src="https://img.shields.io/badge/Instagram-4285F4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a> 
+<a href="https://readme-typing-svg.demolab.com/demo/"><img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=24&duration=2800&pause=900&color=4285F4&center=true&vCenter=true&width=820&height=56&lines=somewhere+between+the+mountains+and+the+terminal+%F0%9F%8F%94%EF%B8%8F;building+things+%E2%80%A2+chasing+sunsets+%E2%80%A2+making+memories;curiosity+is+my+favorite+compass+%F0%9F%A7%AD;life+is+too+big+for+one+identity+%E2%9C%A8" alt="somewhere between the mountains and the terminal; building things, chasing sunsets, making memories; curiosity is my favorite compass; life is too big for one identity" /></a>
 
-<img width="92%" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85" alt="Mountains and a peaceful lake" />“I don't want to just make a living. I want to make a life.” 🌿
-</div>✨ 01 — a little about this wandering human
-🌍 location       earth, for now
-🎓 studying       CSE (AI/ML) · VIT Bhopal · 2024–2028
-🛠️ building       backend, cloud & security systems
-🎨 creating       little edits, websites & experiments
-🌌 loves          open skies, quiet walks & new horizons
-🧭 destination    wherever curiosity takes me
+<a href="https://unfiltered-tau.vercel.app/#story"><img src="https://img.shields.io/badge/🌎_my_little_universe-EA4335?style=for-the-badge" alt="My little universe (portfolio)" /></a>
+<a href="https://www.linkedin.com/in/arav-gupta/"><img src="https://img.shields.io/badge/let's_connect-4285F4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/Aravg2005/"><img src="https://img.shields.io/badge/puzzles_&_problems-FBBC04?style=for-the-badge&logo=leetcode&logoColor=1F1B2E" alt="LeetCode" /></a>
+<a href="mailto:aravlead@gmail.com"><img src="https://img.shields.io/badge/say_hello-34A853?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.instagram.com/mystexecer"><img src="https://img.shields.io/badge/instagram-9C5BD9?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
+<br/><br/>
+
+<img width="92%" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85" alt="Mountains and a peaceful lake" />
+
+### *“I don’t want to just make a living. I want to make a life.”* 🌿
+
+</div>
+
+<br/>
+
+<img src="https://img.shields.io/badge/CHAPTER_1-FBBC04?style=for-the-badge" alt="Chapter 1" />
+
+## ✈️ a little about this wandering human
+
+<img width="100%" src="assets/boarding-pass.svg" alt="Boarding pass: Arav Gupta, from Earth (for now) to wherever curiosity takes me. Class: CSE (AI/ML) at VIT Bhopal, 2024 to 2028. Cargo: backend, cloud and security systems. Carry-on: little edits, websites and experiments. Loves open skies, quiet walks and new horizons." />
+
 I love making things that work, understanding why things break, and discovering things that make me feel alive.
 
-Some days you'll find me debugging a container at 2 AM. Other days I'm editing a reel, building a game, learning something completely unrelated, or dreaming about the next mountain to climb.
+Some days you’ll find me debugging a container at 2 AM. Other days I’m editing a reel, building a game, learning something completely unrelated, or dreaming about the next mountain to climb.
 
-I don't want to fit in one box. I'd rather build a thousand doors. 🚪🌈
+> **I don’t want to fit in one box. I’d rather build a thousand doors.** 🚪🌈
+
 <div align="center">
 <table>
 <tr>
@@ -31,55 +41,118 @@ I don't want to fit in one box. I'd rather build a thousand doors. 🚪🌈
 </tr>
 </table>
 <sub>mountains to climb • paths to wander • sunrises to catch</sub>
-</div>🚀 02 — things I've made with curiosity (and coffee)
-🌟 Project	🌈 What's the story?	🔗 Explore
-🌍 Traveller	My colorful little home on the internet — more than a résumé.	Visit my world
-🎮 PixelMania	Real-time 3D multiplayer game with server-authoritative gameplay, Socket.IO, Redis, MongoDB and AWS deployment.	See the code
-🔐 HireFlow / AirHire	Recruitment automation with authentication, Playwright workflows, integrations and a Jenkins → ECR pipeline.	See the code
-☁️ Infrastructure adventures	Containers, cloud deployment, CI/CD, Linux recovery and the lessons from things breaking spectacularly.	My GitHub
+</div>
 
+<br/>
 
-<div align="center"><a href="https://traveller-smoky.vercel.app/"><img width="85%" src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:FD79A8,50:A29BFE,100:74B9FF&text=✨%20COME%20EXPLORE%20MY%20PORTFOLIO%20✨&fontSize=24&fontColor=FFFFFF" alt="Explore my portfolio" /></a>
-</div>🧑‍💻 03 — the engineering side of my universe
-<div align="center"><img src="https://skillicons.dev/icons?i=linux,bash,aws,docker,jenkins,git,github,nginx,nodejs,express,redis,mongodb,mysql,postgres,js,ts,python,cpp,java,go&perline=10" alt="My technology stack" /></div>
-What makes me curious lately: security engineering, infrastructure as code, AWS IAM, trust boundaries, distributed systems, and building software that's easier to understand when it fails.
-💡 A lesson from Linux: Sometimes fixing the problem is easy. Understanding why it happened is the real adventure.
+<img src="https://img.shields.io/badge/CHAPTER_2-4285F4?style=for-the-badge" alt="Chapter 2" />
 
-A few stories from the trenches:
-- 🔓 Recovered an encrypted Arch Linux system using a verified LUKS header backup.
-- 🐳 Debugged Docker networking, Redis health checks, Nginx/Caddy reverse proxies, Jenkins and AWS connectivity.
-- 🛡️ Built authentication workflows and worked with IAM permissions, JWTs, OTP controls and cryptographic integrity checks.
-- 🎮 Built real-time server-authoritative game logic and deployed containerized services on AWS.
-🎬 04 — but wait, there's more to life than code
-<div align="center"><img width="92%" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1400&q=85" alt="Starry mountain night sky" />🌙 the world is bigger than the screen
+## 🚀 things I’ve made with curiosity (and coffee)
+
+| | Project | What’s the story? | Explore |
+|:-:|---|---|---|
+| ✈️ | **IF/GO** | A voice-only AI travel agent for trips that *might* happen. It decides when to book, hold or wait, and moves money only after you say yes. 33 MCP tools, 202 tests, 17 rounds of “try to break it”. Built at SEED Hackathon 2026 as team #25. | [**Read the journey**](https://ifgo-journey.vercel.app) · [code](https://github.com/Aravcode2005/SEED-NUS) |
+| 🌍 | **Traveller** | My colourful little home on the internet. More than a résumé. | [**Visit my world**](https://traveller-smoky.vercel.app/) |
+| 🎮 | **PixelMania** | A real-time 3D multiplayer game with server-authoritative gameplay, Socket.IO, Redis, MongoDB and an AWS deployment. | [**See the code**](https://github.com/Aravcode2005/PixelMania) |
+| 🔐 | **HireFlow / AirHire** | Recruitment automation with authentication, Playwright workflows, integrations and a Jenkins → ECR pipeline. | [**See the code**](https://github.com/Aravcode2005/HireFlow) |
+| ☁️ | **Infrastructure adventures** | Containers, cloud deployment, CI/CD, Linux recovery, and the lessons from things breaking spectacularly. | [**My GitHub**](https://github.com/Aravcode2005?tab=repositories) |
+
+<div align="center">
+<a href="https://traveller-smoky.vercel.app/"><img width="85%" src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:4285F4,33:EA4335,66:FBBC04,100:34A853&text=✨%20come%20explore%20my%20portfolio%20✨&fontSize=26&fontColor=FFFFFF" alt="Come explore my portfolio" /></a>
+</div>
+
+<br/>
+
+<img src="https://img.shields.io/badge/CHAPTER_3-34A853?style=for-the-badge" alt="Chapter 3" />
+
+## 🧑‍💻 the engineering side of my universe
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=linux,bash,aws,docker,jenkins,git,github,nginx,nodejs,express,redis,mongodb,mysql,postgres,js,ts,python,cpp,java,go&perline=10" alt="Linux, Bash, AWS, Docker, Jenkins, Git, GitHub, Nginx, Node.js, Express, Redis, MongoDB, MySQL, PostgreSQL, JavaScript, TypeScript, Python, C++, Java, Go" />
+</div>
+
+**Curious lately about:** security engineering · infrastructure as code · AWS IAM · trust boundaries · distributed systems · software that’s easy to understand when it fails.
+
+> [!TIP]
+> **A lesson from Linux:** sometimes fixing the problem is easy. Understanding *why* it happened is the real adventure. 🐧
+
+**🐛 stories from the trenches**
+
+| | |
+|:-:|---|
+| 🔓 | Recovered an encrypted Arch Linux system from a verified LUKS header backup. |
+| 🐳 | Debugged Docker networking, Redis health checks, Nginx/Caddy reverse proxies, Jenkins and AWS connectivity. |
+| 🛡️ | Built authentication workflows with IAM permissions, JWTs, OTP controls and cryptographic integrity checks. |
+| 🎮 | Wrote real-time, server-authoritative game logic and shipped containerised services on AWS. |
+| ✈️ | Taught an AI travel agent never to spend a rupee without hearing “yes”, and to prove every booking against its own ledger. |
+
+<br/>
+
+<img src="https://img.shields.io/badge/CHAPTER_4-EA4335?style=for-the-badge" alt="Chapter 4" />
+
+## 🎬 but wait, there’s more to life than code
+
+<div align="center">
+
+<img width="92%" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1400&q=85" alt="Starry mountain night sky" />
+
+### 🌙 the world is bigger than the screen
+
 I like stories. I like creating. I like the feeling of going somewhere new.
 
-🎥 Making edits & reels  ·  🥋 Taekwondo  ·  🎮 Making games
-🏔️ Mountains & trails  ·  🌌 Starry nights  ·  🎧 Music for every mood
+<img src="https://img.shields.io/badge/🎥_edits_&_reels-EA4335?style=for-the-badge" alt="Making edits and reels" />
+<img src="https://img.shields.io/badge/🥋_taekwondo-4285F4?style=for-the-badge" alt="Taekwondo" />
+<img src="https://img.shields.io/badge/🎮_making_games-FBBC04?style=for-the-badge" alt="Making games" />
+<img src="https://img.shields.io/badge/🏔️_mountains_&_trails-34A853?style=for-the-badge" alt="Mountains and trails" />
+<img src="https://img.shields.io/badge/🌌_starry_nights-9C5BD9?style=for-the-badge" alt="Starry nights" />
+<img src="https://img.shields.io/badge/🎧_music_for_every_mood-F06BA8?style=for-the-badge" alt="Music for every mood" />
 
-Some things are worth doing even when they don't belong on a CV.
-</div>🌱 05 — little milestones, big memories
-- 🧠 460+ algorithm problems solved (and many more bugs befriended).
-- 🏆 SOLVIT 2025 finalist and VIT × JHU Health Hackathon finalist.
-- 🤝 GSSoC & SSoC 2026 contributor.
-- 💼 Worked with JP IT Staffing and DeepThought CultureTech Ventures.
-- 🌱 Contributed technical research to the Delhi Air Quality Research Initiative.
-Still a work in progress. Aren't we all?
-📊 06 — a few pixels from GitHub
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Aravcode2005&show_icons=true&hide_border=true&bg_color=0D1023&title_color=FF79C6&text_color=E6E6FA&icon_color=00CEC9" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravcode2005&layout=compact&hide_border=true&bg_color=0D1023&title_color=A29BFE&text_color=E6E6FA" alt="Most used languages" />
+<sub>some things are worth doing even when they don’t belong on a CV.</sub>
 
+</div>
 
-<img src="https://komarev.com/ghpvc/?username=Aravcode2005&label=lovely%20visitors&color=ff69b4&style=flat-square" alt="Profile views" /></div><div align="center">🦋 07 — no final destination
-<img width="92%" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1400&q=85" alt="Warm sunrise over the horizon" />I want to build beautiful things, see beautiful places,
+<br/>
+
+<img src="https://img.shields.io/badge/CHAPTER_5-9C5BD9?style=for-the-badge" alt="Chapter 5" />
+
+## 🌱 little milestones, big memories
+
+<img width="100%" src="assets/milestones.svg" alt="Milestones on a winding rainbow road: 460+ problems solved; SOLVIT 2025 finalist; VIT × JHU Health Hackathon finalist; SEED Hackathon 2026 with IF/GO as team #25; GSSoC and SSoC 2026 contributor; worked with JP IT Staffing and DeepThought CultureTech Ventures; technical research for the Delhi Air Quality Research Initiative." />
+
+<br/>
+
+<img src="https://img.shields.io/badge/CHAPTER_6-FBBC04?style=for-the-badge" alt="Chapter 6" />
+
+## 📊 a few pixels from GitHub
+
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Aravcode2005&show_icons=true&border_radius=24&bg_color=FFF9EF&title_color=EA4335&text_color=1F1B2E&icon_color=4285F4&border_color=1F1B2E" alt="Arav’s GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravcode2005&layout=compact&border_radius=24&bg_color=FFF9EF&title_color=34A853&text_color=1F1B2E&border_color=1F1B2E" alt="Most used languages" />
+<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=Aravcode2005&label=lovely%20visitors&color=4285F4&style=for-the-badge" alt="Profile views" />
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/CHAPTER_7-34A853?style=for-the-badge" alt="Chapter 7" />
+
+## 🦋 no final destination
+
+<img width="92%" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1400&q=85" alt="Warm sunrise over the horizon" />
+
+I want to build beautiful things, see beautiful places,<br/>
 meet beautiful ideas, and never lose the courage to begin again.
 
-Not here to be one thing. Here to be fully alive. 🌈
+### Not here to be one thing. Here to be fully alive. 🌈
 
-<a href="https://unfiltered-tau.vercel.app/"><img src="https://img.shields.io/badge/🌻_STEP_INTO_MY_WORLD-FF6B6B?style=for-the-badge" alt="Visit portfolio" /></a>
-<a href="mailto:aravlead@gmail.com"><img src="https://img.shields.io/badge/💌_DROP_A_HELLO-6C5CE7?style=for-the-badge" alt="Email me" /></a>
+<a href="https://unfiltered-tau.vercel.app/"><img src="https://img.shields.io/badge/🌻_step_into_my_world-EA4335?style=for-the-badge" alt="Step into my world" /></a>
+<a href="mailto:aravlead@gmail.com"><img src="https://img.shields.io/badge/💌_drop_a_hello-4285F4?style=for-the-badge" alt="Drop a hello" /></a>
+<a href="https://ifgo-journey.vercel.app"><img src="https://img.shields.io/badge/✈️_read_the_IF%2FGO_journey-FBBC04?style=for-the-badge" alt="Read the IF/GO journey" /></a>
 
+<sub>made with curiosity, chaos &amp; a little bit of stardust ✨</sub>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=125&section=footer&color=0:4285F4,33:EA4335,66:FBBC04,100:34A853" alt="" />
 
-made with curiosity, chaos & a little bit of stardust ✨
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=125&section=footer&color=0:00CEC9,35:6C5CE7,70:FFB86C,100:FF6B6B" alt="Colorful wave footer" /></div>
+</div>
