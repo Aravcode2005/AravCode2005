@@ -9,6 +9,7 @@
 <a href="https://leetcode.com/u/Aravg2005/"><img src="https://img.shields.io/badge/puzzles_&_problems-FBBC04?style=for-the-badge&logo=leetcode&logoColor=1F1B2E" alt="LeetCode" /></a>
 <a href="mailto:aravlead@gmail.com"><img src="https://img.shields.io/badge/say_hello-34A853?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.instagram.com/mystexecer"><img src="https://img.shields.io/badge/instagram-9C5BD9?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="assets/Arav_Gupta_Resume.pdf"><img src="https://img.shields.io/badge/📄_my_résumé-F06BA8?style=for-the-badge" alt="My résumé (PDF)" /></a>
 
 <br/><br/>
 
