@@ -5,7 +5,7 @@
 <a href="https://readme-typing-svg.demolab.com/demo/"><img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=24&duration=2800&pause=900&color=4285F4&center=true&vCenter=true&width=820&height=56&lines=somewhere+between+the+mountains+and+the+terminal+%F0%9F%8F%94%EF%B8%8F;building+things+%E2%80%A2+chasing+sunsets+%E2%80%A2+making+memories;curiosity+is+my+favorite+compass+%F0%9F%A7%AD;life+is+too+big+for+one+identity+%E2%9C%A8" alt="somewhere between the mountains and the terminal; building things, chasing sunsets, making memories; curiosity is my favorite compass; life is too big for one identity" /></a>
 
 <a href="https://unfiltered-tau.vercel.app/#story"><img src="https://img.shields.io/badge/🌎_my_little_universe-EA4335?style=for-the-badge" alt="My little universe (portfolio)" /></a>
-<a href="https://www.linkedin.com/in/arav-gupta/"><img src="https://img.shields.io/badge/let's_connect-4285F4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/arav-gupta-89ab39332"><img src="https://img.shields.io/badge/let's_connect-4285F4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/Aravg2005/"><img src="https://img.shields.io/badge/puzzles_&_problems-FBBC04?style=for-the-badge&logo=leetcode&logoColor=1F1B2E" alt="LeetCode" /></a>
 <a href="mailto:aravlead@gmail.com"><img src="https://img.shields.io/badge/say_hello-34A853?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.instagram.com/mystexecer"><img src="https://img.shields.io/badge/instagram-9C5BD9?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
