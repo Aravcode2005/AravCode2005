@@ -148,7 +148,7 @@ I like stories. I like creating. I like the feeling of going somewhere new.
 
 ## 🌱 little milestones, big memories
 
-<img width="100%" src="assets/milestones.svg" alt="Milestones on a winding rainbow road: 460+ problems solved; SOLVIT 2025 finalist; VIT × JHU Health Hackathon finalist; SEED Global Hackathon 2026 finalist with IF/GO, top 33 of 1,000 teams; GSSoC and SSoC 2026 contributor; worked with JP IT Staffing and DeepThought CultureTech Ventures; technical research for the Delhi Air Quality Research Initiative." />
+<img width="100%" src="assets/milestones.svg" alt="Milestones on a winding rainbow road: 580+ problems solved; SOLVIT 2025 finalist; VIT × JHU Health Hackathon finalist; SEED Global Hackathon 2026 finalist with IF/GO, top 33 of 1,000 teams; GSSoC and SSoC 2026 contributor; worked with JP IT Staffing and DeepThought CultureTech Ventures; technical research for the Delhi Air Quality Research Initiative." />
 
 <br/>
 
