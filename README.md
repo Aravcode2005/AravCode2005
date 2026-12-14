@@ -4,7 +4,7 @@
 
 <img width="100%" src="assets/hero.svg" alt="Arav Gupta: part engineer, part dreamer, full-time curious human" />
 
-<a href="https://readme-typing-svg.demolab.com/demo/"><img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=24&duration=2800&pause=900&color=4285F4&center=true&vCenter=true&width=820&height=56&lines=SEED+Hackathon+2026+finalist+%F0%9F%8F%86+top+33+of+1%2C000;somewhere+between+the+mountains+and+the+terminal+%F0%9F%8F%94%EF%B8%8F;building+things+%E2%80%A2+chasing+sunsets+%E2%80%A2+making+memories;curiosity+is+my+favorite+compass+%F0%9F%A7%AD;life+is+too+big+for+one+identity+%E2%9C%A8" alt="SEED Hackathon 2026 finalist, top 33 of 1,000; somewhere between the mountains and the terminal; building things, chasing sunsets, making memories; curiosity is my favorite compass; life is too big for one identity" /></a>
+<a href="https://readme-typing-svg.demolab.com/demo/"><img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=24&duration=2800&pause=900&color=4285F4&center=true&vCenter=true&width=820&height=56&lines=SEED+Hackathon+2026+finalist+%F0%9F%8F%86+top+33+of+1%2C000;2+upstream+PRs+to+the+Unikraft+kernel+%F0%9F%90%A7;somewhere+between+the+mountains+and+the+terminal+%F0%9F%8F%94%EF%B8%8F;building+things+%E2%80%A2+chasing+sunsets+%E2%80%A2+making+memories;curiosity+is+my+favorite+compass+%F0%9F%A7%AD;life+is+too+big+for+one+identity+%E2%9C%A8" alt="SEED Hackathon 2026 finalist, top 33 of 1,000; 2 upstream PRs to the Unikraft kernel; somewhere between the mountains and the terminal; building things, chasing sunsets, making memories; curiosity is my favorite compass; life is too big for one identity" /></a>
 
 <a href="https://unfiltered-tau.vercel.app/#story"><img src="https://img.shields.io/badge/🌎_my_little_universe-EA4335?style=for-the-badge" alt="My little universe (portfolio)" /></a>
 <a href="https://www.linkedin.com/in/arav-gupta-89ab39332"><img src="https://img.shields.io/badge/let's_connect-4285F4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -15,11 +15,14 @@
 
 <br/><br/>
 
+<a href="https://github.com/unikraft/unikraft/pull/2024"><img width="100%" src="assets/news-unikraft.svg" alt="Fresh from the kernel: two upstream pull requests to Unikraft, after running the official Codex CLI inside a unikernel" /></a>
+
 <a href="https://github.com/Aravcode2005/SEED-NUS"><img width="100%" src="assets/news.svg" alt="Fresh news: IF/GO is a SEED Global Hackathon 2026 finalist, top 33 of 1,000 teams" /></a>
 
 <img src="https://img.shields.io/badge/🏗️_co--founding-Origin-4285F4?style=flat-square&labelColor=1F1B2E" alt="Co-founding Origin" />
 <img src="https://img.shields.io/badge/🛡️_security_eng-Wayne_Citadel-EA4335?style=flat-square&labelColor=1F1B2E" alt="Security engineering contributor at Wayne Citadel" />
 <img src="https://img.shields.io/badge/🏆_SEED_2026-finalist-FBBC04?style=flat-square&labelColor=1F1B2E" alt="SEED 2026 finalist" />
+<a href="https://github.com/unikraft/unikraft/pulls?q=author%3AAravcode2005"><img src="https://img.shields.io/badge/🐧_kernel_contributor-Unikraft-9C5BD9?style=flat-square&labelColor=1F1B2E" alt="Unikraft kernel contributor" /></a>
 <img src="https://img.shields.io/badge/🚀_open_to-internships-34A853?style=flat-square&labelColor=1F1B2E" alt="Open to internships" />
 
 <br/><br/>
@@ -67,6 +70,7 @@ Some days you’ll find me debugging a container at 2 AM. Other days I’m editi
 
 | | Project | What’s the story? | Explore |
 |:-:|---|---|---|
+| 🐧 | **Codex on a Unikernel** | A Scogo.AI challenge: run the *unmodified* OpenAI Codex CLI inside a unikernel. The first run died at `RIP: 0000000000000000`. I shrank a 279 MiB binary down to a tiny pthread test, read musl’s assembly, and found `clone()` handing the new thread a zeroed register. Then I built Unikraft from source, cleared nine runtime blockers one at a time, and watched `codex-cli 0.174.0` print from inside the guest. Along the way: two kernel PRs (GCC 15/C23 build fix, Linux `TCGETS2` terminal ioctl) and one bug report. Still open: browser-local boot, OAuth and persistence. | [PR #2014](https://github.com/unikraft/unikraft/pull/2014) · [PR #2024](https://github.com/unikraft/unikraft/pull/2024) · [issue #2022](https://github.com/unikraft/unikraft/issues/2022) · [**the journal**](https://scogo-timemachine.vercel.app) |
 | ✈️ | **IF/GO** | A voice-only AI travel agent for trips that *might* happen. It decides when to book, hold or wait, and moves money only after you say yes. 33 MCP tools, 202 tests, 17 rounds of “try to break it”. 🏆 **SEED Global Hackathon 2026 finalist: top 33 of 1,000 teams.** | [**Read the journey**](https://ifgo-journey.vercel.app) · [code](https://github.com/Aravcode2005/SEED-NUS) |
 | 🔬 | **AI Code Review Benchmark** | Put CodeRabbit, Proofline and SonarQube on the same 8 buggy PRs with a sealed answer key, blind scoring and SQLite. Then reproduced a disputed race condition by hand instead of trusting the bot. | <sub>private repo, ask me for a tour</sub> |
 | 🏗️ | **Origin** | Co-founding an AI-native architecture and construction platform that links 3D/BIM design, estimation and pricing. | <sub>building quietly 🤫</sub> |
@@ -89,10 +93,10 @@ Some days you’ll find me debugging a container at 2 AM. Other days I’m editi
 ## 🧑‍💻 the engineering side of my universe
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=linux,bash,aws,docker,jenkins,git,github,nginx,nodejs,express,redis,mongodb,mysql,postgres,js,ts,python,cpp,java,go&perline=10" alt="Linux, Bash, AWS, Docker, Jenkins, Git, GitHub, Nginx, Node.js, Express, Redis, MongoDB, MySQL, PostgreSQL, JavaScript, TypeScript, Python, C++, Java, Go" />
+<img src="https://skillicons.dev/icons?i=linux,arch,c,bash,aws,docker,jenkins,git,github,nginx,nodejs,express,redis,mongodb,mysql,postgres,js,ts,python,cpp,java,go&perline=10" alt="Linux, Arch Linux, C, Bash, AWS, Docker, Jenkins, Git, GitHub, Nginx, Node.js, Express, Redis, MongoDB, MySQL, PostgreSQL, JavaScript, TypeScript, Python, C++, Java, Go" />
 </div>
 
-**Curious lately about:** security engineering · infrastructure as code · AWS IAM · trust boundaries · distributed systems · software that’s easy to understand when it fails.
+**Curious lately about:** unikernels & OS internals · the Linux ABI (registers, syscalls, ELF) · security engineering · infrastructure as code · AWS IAM · trust boundaries · distributed systems · software that’s easy to understand when it fails.
 
 > [!TIP]
 > **A lesson from Linux:** sometimes fixing the problem is easy. Understanding *why* it happened is the real adventure. 🐧
@@ -101,6 +105,8 @@ Some days you’ll find me debugging a container at 2 AM. Other days I’m editi
 
 | | |
 |:-:|---|
+| 🧠 | Chased a `RIP = 0` crash from a 279 MiB Rust binary down to one zeroed register in a unikernel’s `clone()`. |
+| 🐧 | Fixed a GCC 15/C23 build break and added the `TCGETS2` ioctl to Unikraft, then sent both upstream as clean, single-purpose PRs. |
 | 🔓 | Recovered an encrypted Arch Linux system from a verified LUKS header backup. |
 | 🐳 | Debugged Docker networking, Redis health checks, Nginx/Caddy reverse proxies, Jenkins and AWS connectivity. |
 | 🛡️ | Built authentication workflows with IAM permissions, JWTs, OTP controls and cryptographic integrity checks. |
