@@ -28,14 +28,14 @@
 <rect x="6" y="6" width="1188" height="138" rx="30" fill="none" stroke="url(#g2)" stroke-width="5"/>
 <g class="pop"><circle cx="110" cy="75" r="44" fill="#34A853"/><circle cx="110" cy="75" r="44" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="6 8"/><text x="110" y="92" font-size="46" text-anchor="middle">🐧</text></g>
 <text class="t" x="185" y="52" font-size="17" font-weight="700" fill="#34A853" letter-spacing="3">✦ FRESH FROM THE KERNEL ✦</text>
-<text class="t" x="185" y="92" font-size="32" font-weight="800" fill="#FFFFFF">6 upstream PRs to <tspan fill="#8AB4F8">Unikraft</tspan></text>
-<text class="t" x="185" y="122" font-size="19" font-weight="600" fill="#CFCAE3">from RIP: 0 to a full Codex agent turn inside a unikernel</text>
+<text class="t" x="185" y="92" font-size="32" font-weight="800" fill="#FFFFFF">15 upstream PRs to <tspan fill="#8AB4F8">Unikraft</tspan></text>
+<text class="t" x="185" y="122" font-size="19" font-weight="600" fill="#CFCAE3">from RIP: 0 to Codex and Claude Code inside a unikernel</text>
 <g>
 <rect x="890" y="34" width="270" height="82" rx="18" fill="#0E0C17" stroke="url(#g2)" stroke-width="3"/>
 <text class="m" x="908" y="62" font-size="14" fill="#8F89A8">unikraft:~$ /codex exec …</text>
 <text class="m" x="908" y="88" font-size="17" font-weight="700" fill="#34A853">turn.completed ✓</text>
 <rect class="cur" x="908" y="96" width="10" height="14" fill="#FBBC04"/>
-<text class="m" x="926" y="108" font-size="12" fill="#8F89A8">#2031 · #2032 · #2033 · #108</text>
+<text class="m" x="926" y="108" font-size="12" fill="#8F89A8">#2031–37 · #2039–42 · #109</text>
 </g>
 <g fill="#FFFFFF"><circle class="tw" cx="860" cy="36" r="3"/><circle class="tw" cx="850" cy="112" r="2.5" style="animation-delay:.5s"/><circle class="tw" cx="1176" cy="70" r="2.5" style="animation-delay:1s"/><circle class="tw" cx="60" cy="30" r="2.5" style="animation-delay:.8s"/></g>
 </svg>
