@@ -13,47 +13,47 @@ text{font-family:'F','Trebuchet MS','Segoe UI',sans-serif}
 </style>
 <defs><clipPath id="c"><path d="M40 4 H1160 A36 36 0 0 1 1196 40 V196 A22 22 0 0 0 1196 240 V460 A36 36 0 0 1 1160 496 H40 A36 36 0 0 1 4 460 V240 A22 22 0 0 0 4 196 V40 A36 36 0 0 1 40 4 Z"/></clipPath></defs>
 <g clip-path="url(#c)">
-<rect width="1200" height="500" fill="#FFFDF8"/>
-<rect width="1200" height="84" fill="#4285F4"/>
+<rect width="1200" height="500" fill="#FFF9FC"/>
+<rect width="1200" height="84" fill="#5B7FEF"/>
 <text x="44" y="54" font-size="26" font-weight="700" fill="#FFFFFF" letter-spacing="3">✈️ BOARDING PASS</text>
 <text x="860" y="54" font-size="18" font-weight="600" fill="#E3EDFD" letter-spacing="2" text-anchor="end">CURIOSITY AIRLINES · FLIGHT CSE-2028</text>
-<rect x="880" y="0" width="320" height="84" fill="#EA4335"/>
+<rect x="880" y="0" width="320" height="84" fill="#FF5D8F"/>
 <text x="1040" y="54" font-size="22" font-weight="700" fill="#FFFFFF" letter-spacing="3" text-anchor="middle">ADMIT ONE</text>
 
 <g class="rise" style="animation-delay:.1s">
 <text x="44" y="138" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">FROM</text>
-<text x="44" y="200" font-size="66" font-weight="700" fill="#1F1B2E">EARTH</text>
+<text x="44" y="200" font-size="66" font-weight="700" fill="#241B47">EARTH</text>
 <text x="44" y="228" font-size="17" font-weight="600" fill="#6B6680">for now 🌍</text>
 <text x="836" y="138" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2" text-anchor="end">TO</text>
-<text x="836" y="200" font-size="66" font-weight="700" fill="#34A853" text-anchor="end">???</text>
+<text x="836" y="200" font-size="66" font-weight="700" fill="#2FAF9B" text-anchor="end">???</text>
 <text x="836" y="228" font-size="17" font-weight="600" fill="#6B6680" text-anchor="end">wherever curiosity takes me 🧭</text>
 </g>
-<path id="route" d="M290 178 Q 455 110 620 178" fill="none" stroke="#1F1B2E" stroke-width="3" stroke-dasharray="4 10" stroke-linecap="round"/>
+<path id="route" d="M290 178 Q 455 110 620 178" fill="none" stroke="#241B47" stroke-width="3" stroke-dasharray="4 10" stroke-linecap="round"/>
 <text font-size="34" text-anchor="middle" dy="12"><textPath href="#route" startOffset="50%">✈️</textPath>
 </text>
-<circle cx="290" cy="178" r="7" fill="#4285F4"/><circle cx="620" cy="178" r="7" fill="#34A853"/>
+<circle cx="290" cy="178" r="7" fill="#5B7FEF"/><circle cx="620" cy="178" r="7" fill="#2FAF9B"/>
 
 <line x1="44" y1="262" x2="836" y2="262" stroke="#E6E2F0" stroke-width="3"/>
 <g class="rise" style="animation-delay:.35s">
-<text x="44" y="300" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">PASSENGER</text><text x="44" y="330" font-size="24" font-weight="600" fill="#1F1B2E">ARAV GUPTA</text>
-<text x="320" y="300" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">CLASS</text><text x="320" y="330" font-size="24" font-weight="600" fill="#1F1B2E">CSE (AI/ML) · VIT BHOPAL</text>
-<text x="700" y="300" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">TRIP</text><text x="700" y="330" font-size="24" font-weight="600" fill="#4285F4">2024 → 2028</text>
-<text x="44" y="380" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">CARGO</text><text x="44" y="410" font-size="21" font-weight="600" fill="#1F1B2E">backend, cloud &amp; security systems</text>
-<text x="470" y="380" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">CARRY-ON</text><text x="470" y="410" font-size="21" font-weight="600" fill="#1F1B2E">little edits, websites &amp; experiments</text>
+<text x="44" y="300" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">PASSENGER</text><text x="44" y="330" font-size="24" font-weight="600" fill="#241B47">ARAV GUPTA</text>
+<text x="320" y="300" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">CLASS</text><text x="320" y="330" font-size="24" font-weight="600" fill="#241B47">CSE (AI/ML) · VIT BHOPAL</text>
+<text x="700" y="300" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">TRIP</text><text x="700" y="330" font-size="24" font-weight="600" fill="#5B7FEF">2024 → 2028</text>
+<text x="44" y="380" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">CARGO</text><text x="44" y="410" font-size="21" font-weight="600" fill="#241B47">backend, cloud &amp; security systems</text>
+<text x="470" y="380" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">CARRY-ON</text><text x="470" y="410" font-size="21" font-weight="600" fill="#241B47">little edits, websites &amp; experiments</text>
 </g>
-<text class="rise" x="44" y="470" font-size="19" font-weight="600" fill="#9C5BD9" style="animation-delay:.6s">❤️ loves: open skies · quiet walks · new horizons</text>
+<text class="rise" x="44" y="470" font-size="19" font-weight="600" fill="#9D7CF4" style="animation-delay:.6s">❤️ loves: open skies · quiet walks · new horizons</text>
 
-<line x1="880" y1="96" x2="880" y2="490" stroke="#1F1B2E" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+<line x1="880" y1="96" x2="880" y2="490" stroke="#241B47" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
 <g class="rise" style="animation-delay:.5s">
 <text x="912" y="138" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">SEAT</text>
-<text x="912" y="206" font-size="72" font-weight="700" fill="#EA4335">∞</text>
+<text x="912" y="206" font-size="72" font-weight="700" fill="#FF5D8F">∞</text>
 <text x="1060" y="138" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">GATE</text>
-<text x="1060" y="200" font-size="46" font-weight="700" fill="#1F1B2E">2 AM</text>
+<text x="1060" y="200" font-size="46" font-weight="700" fill="#241B47">2 AM</text>
 <text x="912" y="262" font-size="14" font-weight="600" fill="#6B6680" letter-spacing="2">STATUS</text>
-<rect x="912" y="276" width="240" height="44" rx="14" fill="#FBBC04" stroke="#1F1B2E" stroke-width="3"/>
-<text x="1032" y="305" font-size="19" font-weight="700" fill="#1F1B2E" text-anchor="middle">STILL BOARDING ✨</text>
-<rect x="912" y="360" width="5" height="58" fill="#1F1B2E"/><rect x="920" y="360" width="7" height="58" fill="#1F1B2E"/><rect x="933" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="939" y="360" width="2" height="58" fill="#1F1B2E"/><rect x="944" y="360" width="5" height="58" fill="#1F1B2E"/><rect x="955" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="964" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="970" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="977" y="360" width="7" height="58" fill="#1F1B2E"/><rect x="987" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="993" y="360" width="2" height="58" fill="#1F1B2E"/><rect x="999" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="1008" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="1014" y="360" width="2" height="58" fill="#1F1B2E"/><rect x="1019" y="360" width="2" height="58" fill="#1F1B2E"/><rect x="1027" y="360" width="7" height="58" fill="#1F1B2E"/><rect x="1037" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="1043" y="360" width="2" height="58" fill="#1F1B2E"/><rect x="1048" y="360" width="5" height="58" fill="#1F1B2E"/><rect x="1057" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="1066" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="1075" y="360" width="5" height="58" fill="#1F1B2E"/><rect x="1086" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="1092" y="360" width="2" height="58" fill="#1F1B2E"/><rect x="1100" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="1107" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="1116" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="1125" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="1134" y="360" width="3" height="58" fill="#1F1B2E"/><rect x="1141" y="360" width="2" height="58" fill="#1F1B2E"/><rect x="1147" y="360" width="5" height="58" fill="#1F1B2E"/>
+<rect x="912" y="276" width="240" height="44" rx="14" fill="#FFB35C" stroke="#241B47" stroke-width="3"/>
+<text x="1032" y="305" font-size="19" font-weight="700" fill="#241B47" text-anchor="middle">STILL BOARDING ✨</text>
+<rect x="912" y="360" width="5" height="58" fill="#241B47"/><rect x="920" y="360" width="7" height="58" fill="#241B47"/><rect x="933" y="360" width="3" height="58" fill="#241B47"/><rect x="939" y="360" width="2" height="58" fill="#241B47"/><rect x="944" y="360" width="5" height="58" fill="#241B47"/><rect x="955" y="360" width="3" height="58" fill="#241B47"/><rect x="964" y="360" width="3" height="58" fill="#241B47"/><rect x="970" y="360" width="3" height="58" fill="#241B47"/><rect x="977" y="360" width="7" height="58" fill="#241B47"/><rect x="987" y="360" width="3" height="58" fill="#241B47"/><rect x="993" y="360" width="2" height="58" fill="#241B47"/><rect x="999" y="360" width="3" height="58" fill="#241B47"/><rect x="1008" y="360" width="3" height="58" fill="#241B47"/><rect x="1014" y="360" width="2" height="58" fill="#241B47"/><rect x="1019" y="360" width="2" height="58" fill="#241B47"/><rect x="1027" y="360" width="7" height="58" fill="#241B47"/><rect x="1037" y="360" width="3" height="58" fill="#241B47"/><rect x="1043" y="360" width="2" height="58" fill="#241B47"/><rect x="1048" y="360" width="5" height="58" fill="#241B47"/><rect x="1057" y="360" width="3" height="58" fill="#241B47"/><rect x="1066" y="360" width="3" height="58" fill="#241B47"/><rect x="1075" y="360" width="5" height="58" fill="#241B47"/><rect x="1086" y="360" width="3" height="58" fill="#241B47"/><rect x="1092" y="360" width="2" height="58" fill="#241B47"/><rect x="1100" y="360" width="3" height="58" fill="#241B47"/><rect x="1107" y="360" width="3" height="58" fill="#241B47"/><rect x="1116" y="360" width="3" height="58" fill="#241B47"/><rect x="1125" y="360" width="3" height="58" fill="#241B47"/><rect x="1134" y="360" width="3" height="58" fill="#241B47"/><rect x="1141" y="360" width="2" height="58" fill="#241B47"/><rect x="1147" y="360" width="5" height="58" fill="#241B47"/>
 <text x="1032" y="448" font-size="13" font-weight="600" fill="#6B6680" letter-spacing="2" text-anchor="middle">ONE CURIOUS HUMAN</text>
 </g>
 </g>
-<path d="M40 4 H1160 A36 36 0 0 1 1196 40 V196 A22 22 0 0 0 1196 240 V460 A36 36 0 0 1 1160 496 H40 A36 36 0 0 1 4 460 V240 A22 22 0 0 0 4 196 V40 A36 36 0 0 1 40 4 Z" fill="none" stroke="#1F1B2E" stroke-width="5"/></svg>
+<path d="M40 4 H1160 A36 36 0 0 1 1196 40 V196 A22 22 0 0 0 1196 240 V460 A36 36 0 0 1 1160 496 H40 A36 36 0 0 1 4 460 V240 A22 22 0 0 0 4 196 V40 A36 36 0 0 1 40 4 Z" fill="none" stroke="#241B47" stroke-width="5"/></svg>
