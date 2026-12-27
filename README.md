@@ -170,8 +170,6 @@ I like stories. I like creating. I like the feeling of going somewhere new.
 ## 📊 a few pixels from GitHub
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Aravcode2005&show_icons=true&border_radius=24&bg_color=FFF5FA&title_color=FF5D8F&text_color=241B47&icon_color=5B7FEF&border_color=241B47" alt="Arav’s GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravcode2005&layout=compact&border_radius=24&bg_color=FFF5FA&title_color=2FAF9B&text_color=241B47&border_color=241B47" alt="Most used languages" />
 <br/>
 <img height="165" src="https://streak-stats.demolab.com?user=Aravcode2005&background=FFF5FA&border=241B47&ring=FF5D8F&fire=FFB35C&currStreakNum=241B47&sideNums=5B7FEF&currStreakLabel=2FAF9B&sideLabels=241B47&dates=8F89A8&border_radius=24" alt="GitHub streak" />
 <br/>
