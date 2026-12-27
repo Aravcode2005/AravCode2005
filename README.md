@@ -161,6 +161,16 @@ I like stories. I like creating. I like the feeling of going somewhere new.
 
 <img width="100%" src="assets/milestones.svg" alt="Milestones as a constellation: 580+ problems solved; SOLVIT 2025 finalist; VIT × JHU Health Hackathon finalist; SEED Global Hackathon 2026 finalist with IF/GO, top 33 of 1,000 teams; GSSoC and SSoC 2026 contributor; worked with JP IT Staffing and DeepThought CultureTech Ventures; technical research for the Delhi Air Quality Research Initiative; GIFT 2026 Top 12 with Dishari." />
 
+**✨ the story behind the stars**
+
+| | Milestone | What happened |
+|:-:|---|---|
+| 🏆 | **GIFT 2026 · Top 12** | [Dishari](https://github.com/antariksha-agi/dishari-engine), with team ANTRION: checks a bank’s loans against RBI circulars, down to the exact sentence. |
+| 🏆 | **SEED Global Hackathon 2026 · Finalist** | [IF/GO](https://ifgo-journey.vercel.app), with team hexShadows: top 33 of 1,000 teams. |
+| 🏅 | **SOLVIT 2025** and **VIT × JHU Health Hackathon** | Two more hackathon finals. |
+| 🤝 | **GSSoC & SSoC 2026 · Contributor** | Open source, plus [15 PRs to Unikraft](https://github.com/unikraft/unikraft/pulls?q=is%3Apr+author%3AAravcode2005). |
+| 🧠 | **580+ problems solved** | On [LeetCode](https://leetcode.com/u/Aravg2005/) and [Codeforces](https://codeforces.com/profile/Mystcode). |
+
 <br/>
 
 <img width="100%" src="assets/divider.svg" alt="" />
